@@ -1,0 +1,72 @@
+*{
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  text-decoration: none;
+}
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+}
+
+.login-box {
+  width: 350px;
+  margin: 80px auto;
+  text-align: left;
+}
+
+.logo {
+  width: 60px;
+  margin-bottom: 20px;
+}
+
+h2 {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid black;
+  margin-bottom: 15px;
+}
+
+.policy {
+  font-size: 12px;
+  color: gray;
+  margin-bottom: 20px;
+}
+
+.policy a {
+  color: black;
+  text-decoration: underline;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: black;
+  color: white;
+  font-size: 16px;
+}
+button a{
+  color: aliceblue;
+}
+
+button:hover {
+  opacity: 0.9;
+}
+
+.join {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 14px;
+}
+
+.join a {
+  color: black;
+  font-weight: bold;
+}
+
